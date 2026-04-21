@@ -20,6 +20,18 @@ body {
     text-align: center;
 }
 
+.title {
+    font-family: 'Inter', sans-serif;
+    font-size: 3.2rem;       /* Diminuímos um pouco para caber no retângulo */
+    letter-spacing: 0.5rem;
+    color: #a3a3b6;          /* Usei o verde do Play para destacar */
+    
+    /* Alinhamento */
+    display: inline-block;     /* Faz o retângulo envolver apenas o texto */
+    margin-bottom: 2.5rem;
+    text-transform: uppercase;
+}
+
 .timer {
     display: flex;             /* Alinha inputs e dois pontos lado a lado */
     align-items: center;       /* Centraliza verticalmente */
